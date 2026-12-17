@@ -1,0 +1,257 @@
+{
+ "nguon": "DANH SACH KENH.xlsx",
+ "kenh": [
+  {
+   "p": "fb",
+   "n": "Trung Thực Land",
+   "u": "trungthuclandvn",
+   "url": "https://www.facebook.com/trungthuclandvn",
+   "b": "Trung Thực Land",
+   "goal": 2,
+   "team": {
+    "quay": "P.A (Phương Anh), A.Thực",
+    "edit": "Tiệp (chính) – Quý (phụ)",
+    "dang": "Quý (trưa) + Tiệp (tối)"
+   },
+   "note": "Short + BĐS + . YouTube: reup từ TikTok"
+  },
+  {
+   "p": "tt",
+   "n": "Trung Thực Land",
+   "u": "trungthuclandvn",
+   "url": "https://www.tiktok.com/@trungthuclandvn",
+   "b": "Trung Thực Land",
+   "goal": 2,
+   "team": {
+    "quay": "P.A (Phương Anh), A.Thực",
+    "edit": "Tiệp (chính) – Quý (phụ)",
+    "dang": "Quý (trưa) + Tiệp (tối)"
+   },
+   "note": ""
+  },
+  {
+   "p": "yt",
+   "n": "Trung Thực Land",
+   "u": "@TrungThựcLand",
+   "url": "https://www.youtube.com/@TrungThựcLand",
+   "b": "Trung Thực Land",
+   "goal": 2,
+   "team": {
+    "quay": "P.A (Phương Anh), A.Thực",
+    "edit": "Tiệp (chính) – Quý (phụ)",
+    "dang": "Quý (trưa) + Tiệp (tối)"
+   },
+   "note": ""
+  },
+  {
+   "p": "fb",
+   "n": "Thực Nguyễn - Trung Thuc Land",
+   "u": "100088545491246",
+   "url": "https://www.facebook.com/profile.php?id=100088545491246",
+   "b": "Cuộc Sống Của Thực Nguyễn",
+   "goal": 3,
+   "team": {
+    "quay": "A.Thực",
+    "edit": "Tiệp (3–4 video)",
+    "dang": "A.Tiệp"
+   },
+   "note": "BĐS. Fanpage = FP Thực Nguyễn - Trung Thực Land (anh chốt 16/12)"
+  },
+  {
+   "p": "tt",
+   "n": "Cuộc Sống Của Thực Nguyễn",
+   "u": "cuocsongcuathucnguyen",
+   "url": "https://www.tiktok.com/@cuocsongcuathucnguyen",
+   "b": "Cuộc Sống Của Thực Nguyễn",
+   "goal": 3,
+   "team": {
+    "quay": "A.Thực",
+    "edit": "Tiệp (3–4 video)",
+    "dang": "A.Tiệp"
+   },
+   "note": ""
+  },
+  {
+   "p": "yt",
+   "n": "Thực Nguyễn - CEO Trung Thực Land",
+   "u": "@thucnguyen.ceottl",
+   "url": "https://www.youtube.com/@thucnguyen.ceottl",
+   "b": "Cuộc Sống Của Thực Nguyễn",
+   "goal": 3,
+   "team": {
+    "quay": "A.Thực",
+    "edit": "Tiệp (3–4 video)",
+    "dang": "A.Tiệp"
+   },
+   "note": ""
+  },
+  {
+   "p": "tt",
+   "n": "Thực Nguyễn - X Group",
+   "u": "ceothucnguyen.ttl",
+   "url": "https://www.tiktok.com/@ceothucnguyen.ttl",
+   "b": "Thực Nguyễn - X Group",
+   "goal": 1,
+   "team": {
+    "quay": "A.Thực",
+    "edit": "Tiệp + Quý",
+    "dang": "A.Tiệp"
+   },
+   "note": "Kênh CEO Talk cũ (TikTok đã đổi tên). FP Thực Nguyễn - Trung Thực Land là Page của kênh Cuộc Sống; trước nay video CEO cũng đăng kèm lên Page này — X Group có Page riêng thì anh gửi link"
+  },
+  {
+   "p": "tt",
+   "n": "Thực - Tư Vấn",
+   "u": "thuctuvan28",
+   "url": "https://www.tiktok.com/@thuctuvan28",
+   "b": "Thực - Tư Vấn",
+   "goal": 5,
+   "team": {
+    "quay": "A.Thực",
+    "edit": "Quý",
+    "dang": "A.Thực tự đăng"
+   },
+   "note": "Talk"
+  },
+  {
+   "p": "tt",
+   "n": "Trung Thực Commerce",
+   "u": "trungthuccommerce",
+   "url": "https://www.tiktok.com/@trungthuccommerce",
+   "b": "Trung Thực Commerce",
+   "goal": 2,
+   "team": {
+    "quay": "P.A + (A.Thực, các KOL TTCM)",
+    "edit": "Oneshot + Quý (edit)",
+    "dang": "P.A"
+   },
+   "note": ""
+  },
+  {
+   "p": "fb",
+   "n": "Trung Thực Commerce",
+   "u": "",
+   "url": "",
+   "b": "Trung Thực Commerce",
+   "goal": 2,
+   "team": {
+    "quay": "P.A + (A.Thực, các KOL TTCM)",
+    "edit": "Oneshot + Quý (edit)",
+    "dang": "P.A"
+   },
+   "note": ""
+  },
+  {
+   "p": "tt",
+   "n": "Di Sản Trà Việt",
+   "u": "disantraviet",
+   "url": "https://www.tiktok.com/@disantraviet",
+   "b": "Di Sản Trà Việt",
+   "goal": 1,
+   "team": {
+    "quay": "A.Thực",
+    "edit": "Quý (+ đăng bài)",
+    "dang": "A.Quý"
+   },
+   "note": "Trà Bảo Thụ"
+  },
+  {
+   "p": "tt",
+   "n": "Trung Thực Land - Nha Trang",
+   "u": "trung.thc.land.nh",
+   "url": "https://www.tiktok.com/@trung.thc.land.nh",
+   "b": "TTL Nha Trang",
+   "goal": 2,
+   "team": {
+    "quay": "A.Thực + em Ban",
+    "edit": "Tiệp (+ đăng bài)",
+    "dang": "A.Tiệp"
+   },
+   "note": "BĐS Nha Trang – Cam Ranh – Bình Hưng"
+  },
+  {
+   "p": "fb",
+   "n": "TTL Nha Trang",
+   "u": "",
+   "url": "",
+   "b": "TTL Nha Trang",
+   "goal": 2,
+   "team": {
+    "quay": "A.Thực + em Ban",
+    "edit": "Tiệp (+ đăng bài)",
+    "dang": "A.Tiệp"
+   },
+   "note": ""
+  },
+  {
+   "p": "tt",
+   "n": "Trung Thực Commerce Official",
+   "u": "ceottl.01",
+   "url": "https://www.tiktok.com/@ceottl.01",
+   "b": "Kênh khác",
+   "goal": 0,
+   "team": {},
+   "note": "Kênh nhà, tên cũ \"Tôi Là Thực - Trung Thực Land\" — không có trên bảng"
+  },
+  {
+   "p": "tt",
+   "n": "Phương Anh Cùng BDS",
+   "u": "phuonganhcungbds",
+   "url": "https://www.tiktok.com/@phuonganhcungbds",
+   "b": "Kênh khác",
+   "goal": 0,
+   "team": {},
+   "note": "Kênh Phương Anh, được gắn @ trong video TTL"
+  },
+  {
+   "p": "tt",
+   "n": "ChinhsachBDS-Trungthucland",
+   "u": "trungthucland",
+   "url": "https://www.tiktok.com/@trungthucland",
+   "b": "Kênh khác",
+   "goal": 0,
+   "team": {},
+   "note": "Chưa rõ có phải kênh nhà không — anh xác nhận"
+  },
+  {
+   "p": "fb",
+   "n": "Trung Thực Land Miền Nam",
+   "u": "",
+   "url": "",
+   "b": "Kênh khác",
+   "goal": 0,
+   "team": {},
+   "note": "Trang tài khoản anh đang quản lý"
+  },
+  {
+   "p": "fb",
+   "n": "BĐS Trung Thực Land",
+   "u": "",
+   "url": "",
+   "b": "Kênh khác",
+   "goal": 0,
+   "team": {},
+   "note": "Trang tài khoản anh đang quản lý"
+  },
+  {
+   "p": "fb",
+   "n": "Thực Nguyễn - Tìm Nhân Tài",
+   "u": "",
+   "url": "",
+   "b": "Kênh khác",
+   "goal": 0,
+   "team": {},
+   "note": "Trang tài khoản anh đang quản lý"
+  },
+  {
+   "p": "fb",
+   "n": "Di Sản Trà Việt - Bảo Thụ Trà",
+   "u": "",
+   "url": "",
+   "b": "Kênh khác",
+   "goal": 0,
+   "team": {},
+   "note": "Trang tài khoản anh đang quản lý"
+  }
+ ]
+}
